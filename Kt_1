@@ -1,0 +1,40 @@
+6666 tvgfggtype Hobby = "спорт" | "танцы" | "музыка" | "игры";
+
+type Ucheba = "предметы" | "кружки" | "секции" | "курсы";
+type Facultative = Hobby | Ucheba;
+
+type Student = {
+  name: string;
+  age: number;
+  facultative: Facultative;
+};
+
+const StudentType_1:Student={
+    name: "Петя",
+    age:12,
+    facultative: "спорт"
+}
+
+// -----------------------------------
+
+interface StudentIntarface {
+  name: string;
+  age: number;
+  facultative: Facultative;
+}
+
+const studentVasya: StudentIntarface = {
+  name: "Вася",
+  age: 18,
+  facultative: "игры",
+};
+
+const studentPetya: StudentIntarface = {
+  name: "Петя",
+  age: 19,
+  facultative: "кружки",
+};
+
+console.log(studentVasya);
+console.log(studentPetya);
+console.log(StudentType_1)
